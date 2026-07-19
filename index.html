@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Welcome to My Portfolio</h1>
+                    <p>Hi! I'm a creative developer passionate about building amazing digital experiences.</p>
+                    <button class="btn" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">Learn More</button>
+                </div>
+                <div class="hero-image">
+                    <img src="waliphoto.jpg" Profile Photo ">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about " class="about ">
+        <div class="container ">
+            <h2>About Me</h2>
+            <div class="about-content ">
+                <div class="about-image ">
+                    <img src="./IMG_20250610_125621_057.jpg " alt="About Photo ">
+                </div>
+                <div class="about-text ">
+                    <p>I'm a passionate developer with a love for creating beautiful and functional websites. With expertise in HTML, CSS, and JavaScript, I bring ideas to life through clean code and creative design.</p>
+                    <p>I enjoy solving problems, learning new technologies, and collaborating with others to create amazing projects.</p>
+                    <div class="skills ">
+                        <h3>Skills</h3>
+                        <ul>
+                            <li>HTML & CSS</li>
+                            <li>JavaScript</li>
+                            <li>Web Design</li>
+                            <li>UI/UX Development</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects " class="projects ">
+        <div class="container ">
+            <h2>My Projects</h2>
+            <div class="projects-grid ">
+                <div class="project-card ">
+                    <img src="./pexels-wolfart-36146635.jpg " alt="Project 1 ">
+                    <h3>Project One</h3>
+                    <p>A modern web application built with HTML, CSS, and JavaScript.</p>
+                    <a href="# " class="project-link ">View Project →</a>
+                </div>
+                <div class="project-card ">
+                    <img src="./pexels-cottonbro-4622222.jpg " alt="Project 2 ">
+                    <h3>Project Two</h3>
+                    <p>A responsive website design with beautiful animations.</p>
+                    <a href="# " class="project-link ">View Project →</a>
+                </div>
+                <div class="project-card ">
+                    <img src="./pexels-karola-g-8527897.jpg " alt="Project 3 ">
+                    <h3>Project Three</h3>
+                    <p>An interactive web experience with user-friendly interface.</p>
+                    <a href="# " class="project-link ">View Project →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact " class="contact ">
+        <div class="container ">
+            <h2>Get In Touch</h2>
+            <p>I'd love to hear from you! Send me a message.</p>
+            <form class="contact-form ">
+                <input type="text " placeholder="Your Name " required>
+                <input type="email " placeholder="Your Email " required>
+                <textarea placeholder="Your Message " rows="5 " required></textarea>
+                <button type="submit " class="btn ">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer ">
+        <div class="container ">
+            <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+            <div class="social-links ">
+                <a href="https://tiktok.com/@itx_wali313 " target="_blank " class="social-link ">TikTok</a>
+                <a href="https://github.com/wali0302 " target="_blank " class="social-link ">GitHub</a>
+                <a href="https://x.com/waliking19 " class="social-link ">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js "></script>
+</body>
+</html>
